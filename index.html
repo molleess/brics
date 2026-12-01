@@ -93,8 +93,6 @@ h1{font-size:clamp(3.2rem,12vw,6.2rem);font-weight:700;letter-spacing:-.045em;li
 .cap{flex:0 0 auto;align-self:center;background:var(--panel);border:3px solid var(--line);border-radius:2px;
   padding:12px 10px;font-family:var(--mono);font-size:.62rem;font-weight:600;letter-spacing:.07em;color:#000;
   box-shadow:4px 4px 0 var(--shadow)}
-.caption{font-size:.83rem;color:var(--ink-3);max-width:64ch;position:relative;z-index:2}
-.caption b{color:var(--ink-2);font-weight:600}
 
 /* ---------- the ring chain ----------
    The rings are laid out BY THE BROWSER, not positioned over the text. Each one is a
@@ -244,7 +242,6 @@ footer p{font-size:.84rem;color:var(--ink-3);max-width:70ch}
         <div class="cap">CGCT<br>pICH47732</div>
       </div>
     </div>
-    <p class="caption">Six bricks, and the fusion sites really do chain: <b>GGAG · CCAT · AATG · AGGT · GCTT · GGTA · CGCT</b>. The two ends came off a digest of pICH47732 rather than out of a table.</p>
 
     <div class="cta">
       <a class="btn solid" href="#get">Get BRICs</a>
@@ -359,19 +356,13 @@ footer p{font-size:.84rem;color:var(--ink-3);max-width:70ch}
 
 <section class="band tint">
   <div class="in stack g20">
-    <span class="eyebrow">The protocol</span>
+    <span class="eyebrow">Keep track of your experiments</span>
     <h2 class="sec">It belongs to the plasmid, not to the program</h2>
-    <div class="two">
-      <p class="body">A protocol isn't a document BRICs hands you at the end. It's part of the assembly and
-      saved with it, built out of sixteen steps across four groups: starting material, amplification, assembly
-      and downstream. Enzyme units, buffer volumes, incubation times and cycle counts are all clicked and
-      changed in place. A step carrying your edits shows <span class="mono">adjusted · n</span> and a Reset next
-      to it, and the copied text names the steps you changed, so what you ran is what gets written down.</p>
-      <p class="body">The numbers that come out of the sequences stay fixed: primer Tms, product lengths,
-      extension times. Those follow the bench, and letting you edit them would only let the record disagree
-      with the construct. Save a step list you like and it shows up under your own protocols for every assembly
-      after it.</p>
-    </div>
+    <p class="body">A protocol isn't a document BRICs hands you at the end. It's part of the assembly and
+    saved with it, so that the app can serve as a database for the plasmids you have created, and each with
+    the exact protocol you used to produce them. Protocols are already pipelined and all steps are editable:
+    starting material, amplification, assembly and downstream. Enzyme units, buffer volumes, incubation times
+    and cycle counts are all clicked and changed in place.</p>
   </div>
 </section>
 
@@ -407,14 +398,8 @@ footer p{font-size:.84rem;color:var(--ink-3);max-width:70ch}
 <section class="band">
   <div class="in stack g20">
     <span class="eyebrow">Worth knowing</span>
-    <h2 class="sec">Four things BRICs won't pretend about</h2>
+    <h2 class="sec">Three things BRICs won't pretend about</h2>
     <div class="two">
-      <div class="limit">
-        <h3>Level 1 position overhangs start blank</h3>
-        <p>On purpose. They belong to your acceptor and end-linker plasmids, not to the common syntax. The
-        seven-position series is listed on the Syntax tab beside the plasmid that carries each one, and you
-        type yours in from your own maps.</p>
-      </div>
       <div class="limit">
         <h3>Annealing temperatures are a starting point</h3>
         <p>They come from a %GC estimate over the bit of the primer that actually binds the template. When an
@@ -428,9 +413,11 @@ footer p{font-size:.84rem;color:var(--ink-3);max-width:70ch}
         installed apps.</p>
       </div>
       <div class="limit">
-        <h3>Each copy keeps its own notebook</h3>
-        <p>The Mac app, the Windows app and the HTML file each store assemblies where they run. An assembly
-        built in one doesn't turn up in the others, so pick one and stay there, or export what you need.</p>
+        <h3>Not yet a collaborative space</h3>
+        <p>There is no shared lab database. Every copy keeps its own notebook — the Mac app, the Windows app,
+        a downloaded HTML file and the version you open in a browser each store assemblies where they run — so
+        an assembly you build does not appear on a colleague's machine, and two people cannot work in the same
+        notebook. For now, pick one copy, stay in it, and pass work around by hand.</p>
       </div>
     </div>
   </div>
